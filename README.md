@@ -12,7 +12,7 @@ This is the online repository for the article titled **" Biobank-scale genetic c
 ## Citation
 If you use this repository or find it helpful for your research, please cite the corresponding manuscript:
 
-> Biobank-scale genetic characterization of Alzheimer’s disease and related dementias across diverse ancestries (Khani et al., 2024)
+> Biobank-scale genetic characterization of Alzheimer’s disease and related dementias across diverse ancestries (Khani et al., 2025)
 >> Manuscript DOI: https://doi.org/10.1038/s41467-025-62108-y
 >>  GitHub DOI: 10.5281/zenodo.13363465
 
